@@ -1,6 +1,6 @@
 ---
 # defaults file for operator_sdk
-operator_sdk_ver: v1.39.2
+operator_sdk_ver: v1.42.0
 
 operator_sdk_mirror: https://github.com/operator-framework/operator-sdk/releases/download
 operator_sdk_arch_map:
@@ -580,3 +580,59 @@ operator_sdk_checksums:
     linux_ppc64le: sha256:85f06a1e531dd61950fdc52a28a4608018d6afb25340537b651698bc2441d8f6
     # https://github.com/operator-framework/operator-sdk/releases/download/v1.39.2/operator-sdk_linux_s390x
     linux_s390x: sha256:0ffc93a13af77b3fab31d7d74d5d029ef3f92f39c4cac5ed0d0e7e367095cbc4
+  # https://github.com/operator-framework/operator-sdk/releases/download/v1.40.0/checksums.txt
+  v1.40.0:
+    # https://github.com/operator-framework/operator-sdk/releases/download/v1.40.0/operator-sdk_darwin_amd64
+    darwin_amd64: sha256:0178f8f16ff330a1fc8ed02c38bd429fd859c56b45ca6c9b4c6d2822636bfa0c
+    # https://github.com/operator-framework/operator-sdk/releases/download/v1.40.0/operator-sdk_darwin_arm64
+    darwin_arm64: sha256:9cc3f7c88d9d72ac6483034f755169505a100307dd30668aadf9312a29a69137
+    # https://github.com/operator-framework/operator-sdk/releases/download/v1.40.0/operator-sdk_linux_amd64
+    linux_amd64: sha256:660cb16149553f90371508fd45be1a8dc7d77bad3244df83f2bb2a6324da0565
+    # https://github.com/operator-framework/operator-sdk/releases/download/v1.40.0/operator-sdk_linux_arm64
+    linux_arm64: sha256:2017fd31adbba6d7e0a3cd89a207906adb7f4cbb0c99fdf61759f95cd86c754d
+    # https://github.com/operator-framework/operator-sdk/releases/download/v1.40.0/operator-sdk_linux_ppc64le
+    linux_ppc64le: sha256:cbcdf4c6fb70a917b6959356ab29ad52a800968dc285e5b8bf7201258e4a0333
+    # https://github.com/operator-framework/operator-sdk/releases/download/v1.40.0/operator-sdk_linux_s390x
+    linux_s390x: sha256:032ab8066d17941e7f70acd49914fe9b546360a0f428420ce8aab00cc56a7641
+  # https://github.com/operator-framework/operator-sdk/releases/download/v1.41.0/checksums.txt
+  v1.41.0:
+    # https://github.com/operator-framework/operator-sdk/releases/download/v1.41.0/operator-sdk_darwin_amd64
+    darwin_amd64: sha256:fc1e1633829a1f45a5175496e9f0edd8cde8761dfadde902fa497b501df4b217
+    # https://github.com/operator-framework/operator-sdk/releases/download/v1.41.0/operator-sdk_darwin_arm64
+    darwin_arm64: sha256:c9060869589cc04e51f729030423a61f9d5a83b4a7097c8ab513477b4997da96
+    # https://github.com/operator-framework/operator-sdk/releases/download/v1.41.0/operator-sdk_linux_amd64
+    linux_amd64: sha256:b31de0ee36c2bb241bf1d4b89ad15a474c7f2783c39a35834cd2d0911b0c01c8
+    # https://github.com/operator-framework/operator-sdk/releases/download/v1.41.0/operator-sdk_linux_arm64
+    linux_arm64: sha256:86a6c0ce621a0070873a42ae1e1377325f0f7212df4bf1036497a3f91a1a2444
+    # https://github.com/operator-framework/operator-sdk/releases/download/v1.41.0/operator-sdk_linux_ppc64le
+    linux_ppc64le: sha256:cc12e160f5ccaf4218aff16886ce67b21946d3469ee6b7382b35a83de3b723bf
+    # https://github.com/operator-framework/operator-sdk/releases/download/v1.41.0/operator-sdk_linux_s390x
+    linux_s390x: sha256:3af76b3691f086c062b21f0339f8e8230096df731a6d32d655863694427ca481
+  # https://github.com/operator-framework/operator-sdk/releases/download/v1.41.1/checksums.txt
+  v1.41.1:
+    # https://github.com/operator-framework/operator-sdk/releases/download/v1.41.1/operator-sdk_darwin_amd64
+    darwin_amd64: sha256:d1d55418a37f142913b7155cfdd16416aeaa657eb25e27644bd37a91451f7751
+    # https://github.com/operator-framework/operator-sdk/releases/download/v1.41.1/operator-sdk_darwin_arm64
+    darwin_arm64: sha256:e9f3bdc229697a30f725ffa5bbb15ee59ca7eba6e6f58b3028bf940903ed0df6
+    # https://github.com/operator-framework/operator-sdk/releases/download/v1.41.1/operator-sdk_linux_amd64
+    linux_amd64: sha256:348284cbd5298f70e2b0a01f9f86820a3149aa6e7e19272e886a9d5769c7fb69
+    # https://github.com/operator-framework/operator-sdk/releases/download/v1.41.1/operator-sdk_linux_arm64
+    linux_arm64: sha256:719e5565cb11895995284d236e94bc14af0c9e7c96954ce4f30f450d8c86995e
+    # https://github.com/operator-framework/operator-sdk/releases/download/v1.41.1/operator-sdk_linux_ppc64le
+    linux_ppc64le: sha256:0203202c2d62bc8aec6f3896ed9f937b027ccc44ac165376aaf66462c32b71a8
+    # https://github.com/operator-framework/operator-sdk/releases/download/v1.41.1/operator-sdk_linux_s390x
+    linux_s390x: sha256:d1e56bc82766bbcbb3cc6ee7c1ebba450318c1287dc77d94e21cd2415937d958
+  # https://github.com/operator-framework/operator-sdk/releases/download/v1.42.0/checksums.txt
+  v1.42.0:
+    # https://github.com/operator-framework/operator-sdk/releases/download/v1.42.0/operator-sdk_darwin_amd64
+    darwin_amd64: sha256:2a2b03ae4e54d6e7fba42f89b7bdb366cf76ad33ce39967bde5775fbd0c0dba8
+    # https://github.com/operator-framework/operator-sdk/releases/download/v1.42.0/operator-sdk_darwin_arm64
+    darwin_arm64: sha256:57d68ba70d8db64bc7f5bfa754623e0a08f81f85104254aff3774fd3baf88662
+    # https://github.com/operator-framework/operator-sdk/releases/download/v1.42.0/operator-sdk_linux_amd64
+    linux_amd64: sha256:5b730c233dbc8da816dde11ac96ff538929cb9a11aca93cb98d68fe63e89303a
+    # https://github.com/operator-framework/operator-sdk/releases/download/v1.42.0/operator-sdk_linux_arm64
+    linux_arm64: sha256:36ccecbfe6b4f22ca13bb6ae32d5f131f845357b51cabc01381a98a245ea8a37
+    # https://github.com/operator-framework/operator-sdk/releases/download/v1.42.0/operator-sdk_linux_ppc64le
+    linux_ppc64le: sha256:18b4649d6c523ecb03cc501b217b10fb67bc27cf7b7ea24901d184f68b475c34
+    # https://github.com/operator-framework/operator-sdk/releases/download/v1.42.0/operator-sdk_linux_s390x
+    linux_s390x: sha256:4fde96c4ba533d37ec86fec48a5d7a2ca9716886a2801ceb70406a387d84620d
