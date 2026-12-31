@@ -4,6 +4,26 @@ andrewrothstein.operator_sdk
 
 Installs the [operator-sdk](https://coreos.com/operators/)
 
+Installation
+------------
+
+From git, without contacting Ansible Galaxy. Add this to your `requirements.yml` and run `ansible-galaxy role install -r requirements.yml`:
+
+```yml
+- name: andrewrothstein.operator_sdk
+  src: https://github.com/andrewrothstein/ansible-operator_sdk.git
+  scm: git
+  version: <commit sha>
+```
+
+Use the commit of the [release](https://github.com/andrewrothstein/ansible-operator_sdk/tags) you want. A tag name also works, but a tag can be moved and a commit cannot.
+
+From Ansible Galaxy:
+
+```sh
+ansible-galaxy role install andrewrothstein.operator_sdk
+```
+
 Requirements
 ------------
 
